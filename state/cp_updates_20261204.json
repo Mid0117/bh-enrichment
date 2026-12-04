@@ -1,0 +1,46 @@
+{
+  "ts": "2026-12-04T11:34:26.668355+00:00",
+  "neighbor_changes_count": 2,
+  "deals_touched": 5,
+  "updated": 5,
+  "errors": [],
+  "log": [
+    {
+      "deal_id": 7252,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8896",
+        "https://bhinvestments.pipedrive.com/deal/8897"
+      ]
+    },
+    {
+      "deal_id": 8788,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8896",
+        "https://bhinvestments.pipedrive.com/deal/8897"
+      ]
+    },
+    {
+      "deal_id": 8798,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8896",
+        "https://bhinvestments.pipedrive.com/deal/8897"
+      ]
+    },
+    {
+      "deal_id": 8896,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/7252",
+        "https://bhinvestments.pipedrive.com/deal/8798",
+        "https://bhinvestments.pipedrive.com/deal/8788"
+      ]
+    },
+    {
+      "deal_id": 8897,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/7252",
+        "https://bhinvestments.pipedrive.com/deal/8798",
+        "https://bhinvestments.pipedrive.com/deal/8788"
+      ]
+    }
+  ]
+}
