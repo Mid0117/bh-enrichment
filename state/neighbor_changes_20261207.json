@@ -1,0 +1,10 @@
+{
+  "ts": "2026-12-07T04:10:06.284284+00:00",
+  "today_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261207.json",
+  "prev_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261206.json",
+  "today_deal_count": 5038,
+  "prev_deal_count": 5038,
+  "new_deal_count": 0,
+  "neighbor_change_count": 0,
+  "changes": []
+}
