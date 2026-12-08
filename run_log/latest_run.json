@@ -1,9 +1,9 @@
 {
-  "ts": "20261207T040028Z",
-  "date": "20261207",
-  "deals_count": 5038,
-  "notes_deals_count": 241,
-  "deals_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261207.json",
-  "notes_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/notes_20261207.json",
+  "ts": "20261208T080119Z",
+  "date": "20261208",
+  "deals_count": 5075,
+  "notes_deals_count": 252,
+  "deals_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261208.json",
+  "notes_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/notes_20261208.json",
   "errors": []
 }
