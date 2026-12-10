@@ -1,0 +1,310 @@
+{
+  "ts": "2026-12-10T11:16:52.377507+00:00",
+  "neighbor_changes_count": 15,
+  "deals_touched": 33,
+  "updated": 33,
+  "errors": [],
+  "log": [
+    {
+      "deal_id": 717,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8935",
+        "https://bhinvestments.pipedrive.com/deal/8936",
+        "https://bhinvestments.pipedrive.com/deal/8937",
+        "https://bhinvestments.pipedrive.com/deal/8938",
+        "https://bhinvestments.pipedrive.com/deal/8939",
+        "https://bhinvestments.pipedrive.com/deal/8940",
+        "https://bhinvestments.pipedrive.com/deal/8941",
+        "https://bhinvestments.pipedrive.com/deal/8950"
+      ]
+    },
+    {
+      "deal_id": 4095,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8935",
+        "https://bhinvestments.pipedrive.com/deal/8936",
+        "https://bhinvestments.pipedrive.com/deal/8937",
+        "https://bhinvestments.pipedrive.com/deal/8938",
+        "https://bhinvestments.pipedrive.com/deal/8939",
+        "https://bhinvestments.pipedrive.com/deal/8940",
+        "https://bhinvestments.pipedrive.com/deal/8941",
+        "https://bhinvestments.pipedrive.com/deal/8950"
+      ]
+    },
+    {
+      "deal_id": 4168,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8935",
+        "https://bhinvestments.pipedrive.com/deal/8936",
+        "https://bhinvestments.pipedrive.com/deal/8937",
+        "https://bhinvestments.pipedrive.com/deal/8938",
+        "https://bhinvestments.pipedrive.com/deal/8939",
+        "https://bhinvestments.pipedrive.com/deal/8940",
+        "https://bhinvestments.pipedrive.com/deal/8941",
+        "https://bhinvestments.pipedrive.com/deal/8950"
+      ]
+    },
+    {
+      "deal_id": 4169,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8935",
+        "https://bhinvestments.pipedrive.com/deal/8936",
+        "https://bhinvestments.pipedrive.com/deal/8937",
+        "https://bhinvestments.pipedrive.com/deal/8938",
+        "https://bhinvestments.pipedrive.com/deal/8939",
+        "https://bhinvestments.pipedrive.com/deal/8940",
+        "https://bhinvestments.pipedrive.com/deal/8941",
+        "https://bhinvestments.pipedrive.com/deal/8950"
+      ]
+    },
+    {
+      "deal_id": 5335,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8935",
+        "https://bhinvestments.pipedrive.com/deal/8936",
+        "https://bhinvestments.pipedrive.com/deal/8937",
+        "https://bhinvestments.pipedrive.com/deal/8938",
+        "https://bhinvestments.pipedrive.com/deal/8939",
+        "https://bhinvestments.pipedrive.com/deal/8940",
+        "https://bhinvestments.pipedrive.com/deal/8941",
+        "https://bhinvestments.pipedrive.com/deal/8950"
+      ]
+    },
+    {
+      "deal_id": 8935,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4168",
+        "https://bhinvestments.pipedrive.com/deal/4169",
+        "https://bhinvestments.pipedrive.com/deal/717",
+        "https://bhinvestments.pipedrive.com/deal/5335",
+        "https://bhinvestments.pipedrive.com/deal/4095"
+      ]
+    },
+    {
+      "deal_id": 8936,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4168",
+        "https://bhinvestments.pipedrive.com/deal/4169",
+        "https://bhinvestments.pipedrive.com/deal/717",
+        "https://bhinvestments.pipedrive.com/deal/5335",
+        "https://bhinvestments.pipedrive.com/deal/4095"
+      ]
+    },
+    {
+      "deal_id": 8937,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4168",
+        "https://bhinvestments.pipedrive.com/deal/4169",
+        "https://bhinvestments.pipedrive.com/deal/717",
+        "https://bhinvestments.pipedrive.com/deal/5335",
+        "https://bhinvestments.pipedrive.com/deal/4095"
+      ]
+    },
+    {
+      "deal_id": 8938,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4168",
+        "https://bhinvestments.pipedrive.com/deal/4169",
+        "https://bhinvestments.pipedrive.com/deal/717",
+        "https://bhinvestments.pipedrive.com/deal/5335",
+        "https://bhinvestments.pipedrive.com/deal/4095"
+      ]
+    },
+    {
+      "deal_id": 8939,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4168",
+        "https://bhinvestments.pipedrive.com/deal/4169",
+        "https://bhinvestments.pipedrive.com/deal/717",
+        "https://bhinvestments.pipedrive.com/deal/5335",
+        "https://bhinvestments.pipedrive.com/deal/4095"
+      ]
+    },
+    {
+      "deal_id": 8940,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4168",
+        "https://bhinvestments.pipedrive.com/deal/4169",
+        "https://bhinvestments.pipedrive.com/deal/717",
+        "https://bhinvestments.pipedrive.com/deal/5335",
+        "https://bhinvestments.pipedrive.com/deal/4095"
+      ]
+    },
+    {
+      "deal_id": 8941,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4168",
+        "https://bhinvestments.pipedrive.com/deal/4169",
+        "https://bhinvestments.pipedrive.com/deal/717",
+        "https://bhinvestments.pipedrive.com/deal/5335",
+        "https://bhinvestments.pipedrive.com/deal/4095"
+      ]
+    },
+    {
+      "deal_id": 679,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8942",
+        "https://bhinvestments.pipedrive.com/deal/8943",
+        "https://bhinvestments.pipedrive.com/deal/8944",
+        "https://bhinvestments.pipedrive.com/deal/8945",
+        "https://bhinvestments.pipedrive.com/deal/8946",
+        "https://bhinvestments.pipedrive.com/deal/8949"
+      ]
+    },
+    {
+      "deal_id": 1702,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8942",
+        "https://bhinvestments.pipedrive.com/deal/8943",
+        "https://bhinvestments.pipedrive.com/deal/8944",
+        "https://bhinvestments.pipedrive.com/deal/8945",
+        "https://bhinvestments.pipedrive.com/deal/8946",
+        "https://bhinvestments.pipedrive.com/deal/8949"
+      ]
+    },
+    {
+      "deal_id": 4624,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8942",
+        "https://bhinvestments.pipedrive.com/deal/8943",
+        "https://bhinvestments.pipedrive.com/deal/8944",
+        "https://bhinvestments.pipedrive.com/deal/8945",
+        "https://bhinvestments.pipedrive.com/deal/8946",
+        "https://bhinvestments.pipedrive.com/deal/8949"
+      ]
+    },
+    {
+      "deal_id": 8942,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4624",
+        "https://bhinvestments.pipedrive.com/deal/1702",
+        "https://bhinvestments.pipedrive.com/deal/679"
+      ]
+    },
+    {
+      "deal_id": 8943,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4624",
+        "https://bhinvestments.pipedrive.com/deal/1702",
+        "https://bhinvestments.pipedrive.com/deal/679"
+      ]
+    },
+    {
+      "deal_id": 8944,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4624",
+        "https://bhinvestments.pipedrive.com/deal/1702",
+        "https://bhinvestments.pipedrive.com/deal/679"
+      ]
+    },
+    {
+      "deal_id": 8945,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4624",
+        "https://bhinvestments.pipedrive.com/deal/1702",
+        "https://bhinvestments.pipedrive.com/deal/679"
+      ]
+    },
+    {
+      "deal_id": 8946,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4624",
+        "https://bhinvestments.pipedrive.com/deal/1702",
+        "https://bhinvestments.pipedrive.com/deal/679"
+      ]
+    },
+    {
+      "deal_id": 8949,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4624",
+        "https://bhinvestments.pipedrive.com/deal/1702",
+        "https://bhinvestments.pipedrive.com/deal/679"
+      ]
+    },
+    {
+      "deal_id": 8950,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/4168",
+        "https://bhinvestments.pipedrive.com/deal/4169",
+        "https://bhinvestments.pipedrive.com/deal/717",
+        "https://bhinvestments.pipedrive.com/deal/5335",
+        "https://bhinvestments.pipedrive.com/deal/4095"
+      ]
+    },
+    {
+      "deal_id": 8898,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8899,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8900,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8901,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8902,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8903,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8904,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8905,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8906,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8907,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8951"
+      ]
+    },
+    {
+      "deal_id": 8951,
+      "added": [
+        "https://bhinvestments.pipedrive.com/deal/8898",
+        "https://bhinvestments.pipedrive.com/deal/8899",
+        "https://bhinvestments.pipedrive.com/deal/8900",
+        "https://bhinvestments.pipedrive.com/deal/8901",
+        "https://bhinvestments.pipedrive.com/deal/8902",
+        "https://bhinvestments.pipedrive.com/deal/8903",
+        "https://bhinvestments.pipedrive.com/deal/8904",
+        "https://bhinvestments.pipedrive.com/deal/8905",
+        "https://bhinvestments.pipedrive.com/deal/8906",
+        "https://bhinvestments.pipedrive.com/deal/8907"
+      ]
+    }
+  ]
+}

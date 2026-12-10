@@ -1,0 +1,16 @@
+{
+  "ts": "20261210T110609Z",
+  "date": "20261210",
+  "parent_deals_processed": 1402,
+  "updated": 1402,
+  "skipped_unchanged": 0,
+  "total_blocks_rendered": 3346,
+  "wants_to_sell_counts": {
+    "likely (asking price set)": 767,
+    "yes (per notes)": 849,
+    "unknown": 1730
+  },
+  "errors": [],
+  "backup_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/connected_properties_backup_20261210.json",
+  "backup_size_bytes": 1023423
+}

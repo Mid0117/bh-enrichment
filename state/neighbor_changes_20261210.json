@@ -1,0 +1,184 @@
+{
+  "ts": "2026-12-10T11:16:32.038922+00:00",
+  "today_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261210.json",
+  "prev_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261209.json",
+  "today_deal_count": 5092,
+  "prev_deal_count": 5075,
+  "new_deal_count": 17,
+  "neighbor_change_count": 15,
+  "changes": [
+    {
+      "new_deal_id": 8935,
+      "block_key": "BX-2688",
+      "existing_neighbor_deal_ids": [
+        717,
+        4095,
+        4168,
+        4169,
+        5335
+      ],
+      "new_deal_title": "888 LONGWOOD AVENUE, BRONX NY 10459"
+    },
+    {
+      "new_deal_id": 8936,
+      "block_key": "BX-2688",
+      "existing_neighbor_deal_ids": [
+        717,
+        4095,
+        4168,
+        4169,
+        5335
+      ],
+      "new_deal_title": "886 LONGWOOD AVENUE, BRONX NY 10459"
+    },
+    {
+      "new_deal_id": 8937,
+      "block_key": "BX-2688",
+      "existing_neighbor_deal_ids": [
+        717,
+        4095,
+        4168,
+        4169,
+        5335
+      ],
+      "new_deal_title": "789 HEWITT PLACE, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8938,
+      "block_key": "BX-2688",
+      "existing_neighbor_deal_ids": [
+        717,
+        4095,
+        4168,
+        4169,
+        5335
+      ],
+      "new_deal_title": "787 HEWITT PLACE, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8939,
+      "block_key": "BX-2688",
+      "existing_neighbor_deal_ids": [
+        717,
+        4095,
+        4168,
+        4169,
+        5335
+      ],
+      "new_deal_title": "785 HEWITT PLACE, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8940,
+      "block_key": "BX-2688",
+      "existing_neighbor_deal_ids": [
+        717,
+        4095,
+        4168,
+        4169,
+        5335
+      ],
+      "new_deal_title": "896 LONGWOOD AVENUE, BRONX NY 10459"
+    },
+    {
+      "new_deal_id": 8941,
+      "block_key": "BX-2688",
+      "existing_neighbor_deal_ids": [
+        717,
+        4095,
+        4168,
+        4169,
+        5335
+      ],
+      "new_deal_title": "898 LONGWOOD AVENUE, BRONX NY 10459"
+    },
+    {
+      "new_deal_id": 8942,
+      "block_key": "BX-2695",
+      "existing_neighbor_deal_ids": [
+        679,
+        1702,
+        4624
+      ],
+      "new_deal_title": "756 HEWITT PLACE, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8943,
+      "block_key": "BX-2695",
+      "existing_neighbor_deal_ids": [
+        679,
+        1702,
+        4624
+      ],
+      "new_deal_title": "754 HEWITT PLACE, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8944,
+      "block_key": "BX-2695",
+      "existing_neighbor_deal_ids": [
+        679,
+        1702,
+        4624
+      ],
+      "new_deal_title": "752 HEWITT PLACE, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8945,
+      "block_key": "BX-2695",
+      "existing_neighbor_deal_ids": [
+        679,
+        1702,
+        4624
+      ],
+      "new_deal_title": "905 EAST 156 STREET, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8946,
+      "block_key": "BX-2695",
+      "existing_neighbor_deal_ids": [
+        679,
+        1702,
+        4624
+      ],
+      "new_deal_title": "764 HEWITT PLACE, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8949,
+      "block_key": "BX-2695",
+      "existing_neighbor_deal_ids": [
+        679,
+        1702,
+        4624
+      ],
+      "new_deal_title": "901 & 903 EAST 156 STREET, BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8950,
+      "block_key": "BX-2688",
+      "existing_neighbor_deal_ids": [
+        717,
+        4095,
+        4168,
+        4169,
+        5335
+      ],
+      "new_deal_title": "LONGWOOD AVENUE (BLK 2688/LOT 165), BRONX NY 10455"
+    },
+    {
+      "new_deal_id": 8951,
+      "block_key": "BX-2912",
+      "existing_neighbor_deal_ids": [
+        8898,
+        8899,
+        8900,
+        8901,
+        8902,
+        8903,
+        8904,
+        8905,
+        8906,
+        8907
+      ],
+      "new_deal_title": "500 CLAREMONT PARKWAY, BRONX NY 10457"
+    }
+  ]
+}
