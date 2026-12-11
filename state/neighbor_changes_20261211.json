@@ -1,0 +1,162 @@
+{
+  "ts": "2026-12-11T12:04:25.629665+00:00",
+  "today_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261211.json",
+  "prev_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261210.json",
+  "today_deal_count": 5107,
+  "prev_deal_count": 5092,
+  "new_deal_count": 15,
+  "neighbor_change_count": 15,
+  "changes": [
+    {
+      "new_deal_id": 8960,
+      "block_key": "BK-5085",
+      "existing_neighbor_deal_ids": [
+        7089,
+        8481,
+        8482,
+        8483
+      ],
+      "new_deal_title": "216 LENOX ROAD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8961,
+      "block_key": "BK-5085",
+      "existing_neighbor_deal_ids": [
+        7089,
+        8481,
+        8482,
+        8483
+      ],
+      "new_deal_title": "729 ROGERS AVENUE, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8962,
+      "block_key": "BK-5085",
+      "existing_neighbor_deal_ids": [
+        7089,
+        8481,
+        8482,
+        8483
+      ],
+      "new_deal_title": "731 ROGERS AVENUE, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8963,
+      "block_key": "BK-5085",
+      "existing_neighbor_deal_ids": [
+        7089,
+        8481,
+        8482,
+        8483
+      ],
+      "new_deal_title": "214 LENOX ROAD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8964,
+      "block_key": "BK-5085",
+      "existing_neighbor_deal_ids": [
+        7089,
+        8481,
+        8482,
+        8483
+      ],
+      "new_deal_title": "212 LENOX ROAD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8965,
+      "block_key": "BK-5085",
+      "existing_neighbor_deal_ids": [
+        7089,
+        8481,
+        8482,
+        8483
+      ],
+      "new_deal_title": "199 LINDEN BOULEVARD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8966,
+      "block_key": "BK-5085",
+      "existing_neighbor_deal_ids": [
+        7089,
+        8481,
+        8482,
+        8483
+      ],
+      "new_deal_title": "210 LENOX ROAD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8952,
+      "block_key": "BK-5066",
+      "existing_neighbor_deal_ids": [
+        8947,
+        8948
+      ],
+      "new_deal_title": "209 LENOX ROAD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8953,
+      "block_key": "BK-5066",
+      "existing_neighbor_deal_ids": [
+        8947,
+        8948
+      ],
+      "new_deal_title": "207 LENOX ROAD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8954,
+      "block_key": "BK-5066",
+      "existing_neighbor_deal_ids": [
+        8947,
+        8948
+      ],
+      "new_deal_title": "205 LENOX ROAD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8955,
+      "block_key": "BK-5066",
+      "existing_neighbor_deal_ids": [
+        8947,
+        8948
+      ],
+      "new_deal_title": "215 LENOX ROAD, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8956,
+      "block_key": "BK-5066",
+      "existing_neighbor_deal_ids": [
+        8947,
+        8948
+      ],
+      "new_deal_title": "693 ROGERS AVENUE, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8957,
+      "block_key": "BK-5066",
+      "existing_neighbor_deal_ids": [
+        8947,
+        8948
+      ],
+      "new_deal_title": "691 ROGERS AVENUE, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8958,
+      "block_key": "BK-5066",
+      "existing_neighbor_deal_ids": [
+        8947,
+        8948
+      ],
+      "new_deal_title": "689 ROGERS AVENUE, BROOKLYN NY 11226"
+    },
+    {
+      "new_deal_id": 8959,
+      "block_key": "BK-5085",
+      "existing_neighbor_deal_ids": [
+        7089,
+        8481,
+        8482,
+        8483
+      ],
+      "new_deal_title": "222 LENOX ROAD, BROOKLYN NY 11226"
+    }
+  ]
+}
