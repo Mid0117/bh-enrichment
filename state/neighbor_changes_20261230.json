@@ -1,0 +1,29 @@
+{
+  "ts": "2026-12-30T03:25:31.610061+00:00",
+  "today_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261230.json",
+  "prev_path": "/home/runner/work/bh-enrichment/bh-enrichment/state/deals_20261229.json",
+  "today_deal_count": 5192,
+  "prev_deal_count": 5172,
+  "new_deal_count": 20,
+  "neighbor_change_count": 1,
+  "changes": [
+    {
+      "new_deal_id": 9032,
+      "block_key": "BX-2447",
+      "existing_neighbor_deal_ids": [
+        1855,
+        8803,
+        8804,
+        8812,
+        8813,
+        8814,
+        8819,
+        8820,
+        8821,
+        8822,
+        8823
+      ],
+      "new_deal_title": "254 EAST 165 STREET, BRONX NY 10456"
+    }
+  ]
+}
